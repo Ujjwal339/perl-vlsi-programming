@@ -1,4 +1,4 @@
-# Perl VLSI Programming Experiments
+# Perl VLSI Programming
 
 A collection of Perl programming experiments focused on **VLSI design, semiconductor devices, EDA report automation, and interactive scripting**.
 
