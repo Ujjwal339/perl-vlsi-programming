@@ -227,20 +227,6 @@ In particular, the report-parser experiment demonstrates how scripting can reduc
 
 The NMOS experiment connects programming with semiconductor-device fundamentals, while the keyword game demonstrates simple Perl/TCL integration in an EDA-oriented context.
 
-## Notes on the Cleaned Versions
-
-The programs were cleaned to improve:
-
-- Perl syntax and readability
-- Lexical scoping
-- Variable declarations
-- Input handling
-- Error handling for file operations
-- Regular-expression safety
-- Maintainability
-- Consistent naming and formatting
-
-The functionality and educational objectives remain aligned with the original four experiments.
 
 ## Author
 
