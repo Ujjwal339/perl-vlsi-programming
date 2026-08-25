@@ -1,0 +1,9 @@
+# Generated outputs
+final_report.txt
+result.tcl
+
+# Editor / OS files
+*.swp
+*.swo
+*~
+.DS_Store
